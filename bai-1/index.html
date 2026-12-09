@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bài 1 - Áo dài Tunn</title>
+  <link rel="stylesheet" href="bootstrap.min.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="activity-area">
+    <a class="back-link" href="../index.html">Chọn bài khác</a>
+    <div class="activity-ribbon">Sell cực lớn</div>
+  </div>
+
+  <div class="store-frame">
+    <header class="site-header">
+      <a class="store-logo" href="#" aria-label="Tunn trang chủ">Tunn</a>
+      <nav class="main-nav" aria-label="Điều hướng chính">
+        <a href="#products">TRANG CHỦ</a>
+        <a href="#products">DESIGN</a>
+        <a href="#products">VÁY</a>
+        <a href="#products">ÁO</a>
+        <a href="#products">QUẦN</a>
+        <a href="#about">ABOUT</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-button" type="button" aria-label="Tài khoản">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"></path></svg>
+        </button>
+        <button class="icon-button cart-button" type="button" aria-label="Giỏ hàng">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.2 11.2a2 2 0 0 0 2 1.6h8.5a2 2 0 0 0 1.9-1.4L22 8H6"></path><circle cx="10" cy="21" r="1"></circle><circle cx="18" cy="21" r="1"></circle></svg>
+          <span id="cart-count" class="cart-count" aria-live="polite" hidden>0</span>
+        </button>
+        <form class="search-box" id="search-form" role="search">
+          <label class="visually-hidden" for="product-search">Tìm sản phẩm</label>
+          <input id="product-search" type="search" placeholder="Search...">
+          <button type="submit" aria-label="Tìm kiếm"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg></button>
+        </form>
+      </div>
+    </header>
+
+    <main>
+      <section class="products-section" id="products" aria-labelledby="products-title">
+        <h1 id="products-title">Sản phẩm bán chạy</h1>
+        <div class="product-grid">
+          <article class="card product-card" data-search="áo dài thêu họa tiết">
+            <div class="card-header"><img class="product-image" src="images/ao-dai-theu.jpg" alt="Áo dài thêu họa tiết"></div>
+            <div class="card-body"><h2>Áo dài thêu họa tiết</h2><p class="product-price">1.220.000đ</p></div>
+            <div class="card-footer"><button class="add-to-cart" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.2 11.2a2 2 0 0 0 2 1.6h8.5a2 2 0 0 0 1.9-1.4L22 8H6"></path><circle cx="10" cy="21" r="1"></circle><circle cx="18" cy="21" r="1"></circle></svg><span>Mua ngay</span></button></div>
+          </article>
+
+          <article class="card product-card" data-search="áo dài truyền thống">
+            <div class="card-header"><img class="product-image" src="images/ao-dai-truyen-thong.jpg" alt="Áo dài truyền thống"></div>
+            <div class="card-body"><h2>Áo dài truyền thống</h2><p class="product-price">2.000.000đ</p></div>
+            <div class="card-footer"><button class="add-to-cart" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.2 11.2a2 2 0 0 0 2 1.6h8.5a2 2 0 0 0 1.9-1.4L22 8H6"></path><circle cx="10" cy="21" r="1"></circle><circle cx="18" cy="21" r="1"></circle></svg><span>Mua ngay</span></button></div>
+          </article>
+
+          <article class="card product-card" data-search="áo dài đỏ">
+            <div class="card-header"><img class="product-image" src="images/ao-dai-do.jpg" alt="Áo dài đỏ"></div>
+            <div class="card-body"><h2>Áo dài đỏ</h2><p class="product-price">900.000đ</p></div>
+            <div class="card-footer"><button class="add-to-cart" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.2 11.2a2 2 0 0 0 2 1.6h8.5a2 2 0 0 0 1.9-1.4L22 8H6"></path><circle cx="10" cy="21" r="1"></circle><circle cx="18" cy="21" r="1"></circle></svg><span>Mua ngay</span></button></div>
+          </article>
+
+          <article class="card product-card" data-search="áo dài hiện đại">
+            <div class="card-header"><img class="product-image" src="images/ao-dai-hien-dai.jpg" alt="Áo dài hiện đại"></div>
+            <div class="card-body"><h2>Áo dài hiện đại</h2><p class="product-price">1.640.000đ</p></div>
+            <div class="card-footer"><button class="add-to-cart" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.2 11.2a2 2 0 0 0 2 1.6h8.5a2 2 0 0 0 1.9-1.4L22 8H6"></path><circle cx="10" cy="21" r="1"></circle><circle cx="18" cy="21" r="1"></circle></svg><span>Mua ngay</span></button></div>
+          </article>
+        </div>
+        <p id="no-results" class="no-results" hidden>Không tìm thấy sản phẩm phù hợp.</p>
+      </section>
+    </main>
+  </div>
+  <footer class="site-footer" id="about"></footer>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bài 2 - Fashion Accessories</title>
+  <link rel="stylesheet" href="bootstrap.min.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Fashion trang chủ">FASHION</a>
+    <nav aria-label="Điều hướng chính">
+      <a class="active" href="#home">TRANG CHỦ</a>
+      <a href="#shop">SẢN PHẨM</a>
+      <a href="#shop">THỜI TRANG</a>
+      <a href="#about">LIÊN HỆ</a>
+    </nav>
+    <div class="actions">
+      <a class="back-link" href="../index.html">Chọn bài khác</a>
+      <button class="icon-button" type="button" aria-label="Tìm kiếm"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"></circle><path d="m16 16 5 5"></path></svg></button>
+      <button class="icon-button cart-button" type="button" aria-label="Giỏ hàng"><svg viewBox="0 0 24 24"><path d="M3 4h2l2.2 11.2a2 2 0 0 0 2 1.6h8.5a2 2 0 0 0 1.9-1.4L22 8H6"></path><circle cx="10" cy="21" r="1"></circle><circle cx="18" cy="21" r="1"></circle></svg><span id="cart-count" hidden>0</span></button>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero" aria-label="Bộ sưu tập thời trang">
+      <img src="images/women-banner.jpg" alt="Người mẫu thời trang nữ với kính râm">
+      <div class="hero-copy">
+        <p>Bộ sưu tập mới</p>
+        <h1>Phong cách<br>thành thật</h1>
+        <a href="#shop">Khám phá ngay</a>
+      </div>
+    </section>
+
+    <section class="shop" id="shop" aria-labelledby="shop-title">
+      <div class="section-heading">
+        <p>NEW COLLECTION</p>
+        <h2 id="shop-title">Phụ kiện nổi bật</h2>
+      </div>
+      <div class="product-grid">
+        <article class="product-card">
+          <div class="product-image"><img src="images/kính.jpg" alt="Kính mát tròn kim loại"></div>
+          <div class="product-info">
+            <div><p>Kính mát</p><h3>Round Sunglasses</h3></div>
+            <strong>1.290.000đ</strong>
+          </div>
+          <button class="add-to-cart" type="button">Thêm vào giỏ</button>
+        </article>
+        <article class="product-card">
+          <div class="product-image"><img src="images/women-bag.jpg" alt="Túi xách nữ màu đen"></div>
+          <div class="product-info">
+            <div><p>Túi xách</p><h3>GG Quilted Bag</h3></div>
+            <strong>3.450.000đ</strong>
+          </div>
+          <button class="add-to-cart" type="button">Thêm vào giỏ</button>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer id="about">FASHION - Nâng tầm phong cách của bạn</footer>
+</body>
+</html>
