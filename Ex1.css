@@ -1,0 +1,26 @@
+.container {
+    width: 600px;
+    max-width: 90%;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: darkgray;
+    border: 2px solid red;
+}
+
+h1 {
+    text-align: center;
+    color: royalblue;
+}
+
+input {
+    width: 55%;
+}
+
+select {
+    color: red;
+}
+
+#display {
+    color: red;
+    font-size: 30px;
+}
